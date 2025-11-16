@@ -1,0 +1,2 @@
+# AiFixMyWords
+Initial repository setup.
